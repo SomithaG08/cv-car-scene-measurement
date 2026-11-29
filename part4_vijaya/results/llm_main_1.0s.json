@@ -1,0 +1,88 @@
+{
+  "model": "gemini-4-hydrogen",
+  "frames": 56,
+  "every_s": 1.0,
+  "seconds": 51.0,
+  "tokens_in": 62040,
+  "tokens_out": 9774,
+  "cost_usd": 0.0905,
+  "L->R": 6,
+  "R->L": 9,
+  "crossings": [
+    {
+      "time_s": 1.5,
+      "direction": "L->R",
+      "description": "Silver SUV"
+    },
+    {
+      "time_s": 2.5,
+      "direction": "R->L",
+      "description": "Blue-grey crossover SUV"
+    },
+    {
+      "time_s": 4.5,
+      "direction": "R->L",
+      "description": "Light blue MPV"
+    },
+    {
+      "time_s": 11.0,
+      "direction": "R->L",
+      "description": "Red car entering side street"
+    },
+    {
+      "time_s": 13.0,
+      "direction": "R->L",
+      "description": "Silver SUV entering side street"
+    },
+    {
+      "time_s": 29.5,
+      "direction": "L->R",
+      "description": "White van"
+    },
+    {
+      "time_s": 32.0,
+      "direction": "L->R",
+      "description": "Silver MPV"
+    },
+    {
+      "time_s": 33.0,
+      "direction": "L->R",
+      "description": "Dark grey hatchback"
+    },
+    {
+      "time_s": 36.0,
+      "direction": "L->R",
+      "description": "White small van"
+    },
+    {
+      "time_s": 39.0,
+      "direction": "R->L",
+      "description": "Black hatchback"
+    },
+    {
+      "time_s": 40.0,
+      "direction": "L->R",
+      "description": "Black hatchback"
+    },
+    {
+      "time_s": 40.0,
+      "direction": "R->L",
+      "description": "White car entering side street"
+    },
+    {
+      "time_s": 45.0,
+      "direction": "R->L",
+      "description": "White sedan"
+    },
+    {
+      "time_s": 48.5,
+      "direction": "R->L",
+      "description": "Black van"
+    },
+    {
+      "time_s": 51.5,
+      "direction": "R->L",
+      "description": "Orange-red crossover SUV"
+    }
+  ]
+}

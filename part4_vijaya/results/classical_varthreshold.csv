@@ -1,0 +1,4 @@
+var_threshold,tracks,L->R,R->L,err L->R,err R->L,abs_error,pct_error
+16,106,6,2,1,6,7,46.7
+40,67,7,2,0,6,6,40.0
+80,45,7,2,0,6,6,40.0

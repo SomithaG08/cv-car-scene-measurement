@@ -1,0 +1,3 @@
+method,part,pred L->R,pred R->L,true L->R,true R->L,abs_error,pct_error,fps
+classical (MOG2),full clip,7,2,7,8,6,40.0,71.4
+classical (MOG2),37–55 s,5,0,2,3,6,120.0,71.4
