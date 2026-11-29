@@ -1,0 +1,35 @@
+# videos and anything that shows the scene (shared with the teacher by link only)
+data/
+*.mp4
+*.mov
+*.avi
+
+# model weights and training runs (rebuilt by the notebooks)
+*.pt
+!models/yolo11n_finetuned.pt
+runs/
+trackers/_live.yaml
+
+# big caches
+results/*.pkl
+
+# annotation work files (exports go to annotations/)
+annotation_work/
+
+# secrets and system files
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# course documents and local working folders
+*.pdf
+Videos/
+*.tar
+annotations/detection/prelabels/
+
+# presentation material and per-member copies (not part of the repo)
+present_tomorrow/
+git_parts/
