@@ -1,0 +1,5 @@
+model,conf,chosen_on,precision,recall,F1,counting_error_per_frame,frames_counted_exactly_pct
+pretrained YOLO11n (car+truck),0.2,validation,0.815,0.907,0.859,0.5,56.0
+pretrained YOLO11n (car+truck),0.9,contrast,1.0,0.053,0.101,2.86,0.0
+fine-tuned YOLO11n,0.35,validation,0.676,0.762,0.717,0.78,42.0
+fine-tuned YOLO11n,0.9,contrast,1.0,0.272,0.427,2.2,0.0

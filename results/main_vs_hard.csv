@@ -1,0 +1,5 @@
+k,main clip % error,hard clip % error
+LLM (1 frame/s),13.3,
+classical,40.0,0.0
+fine-tuned YOLO11n + tracker,13.3,60.0
+pretrained YOLO11n + tracker,13.3,60.0
