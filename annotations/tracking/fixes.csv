@@ -1,0 +1,5 @@
+action,id,other_id,frame,note
+merge,28,33,,same dark car hidden behind the white van (frames 1076-1101); checked on frames 1060-1102
+merge,30,41,,same parked car on the right: ID changed from 30 to 41 when it started moving (group review)
+delete,113,,,second box on half of car 111 (group review)
+delete,100,,,box on the bus; buses are not counted (group review)
