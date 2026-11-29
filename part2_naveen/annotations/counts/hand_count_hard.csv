@@ -1,6 +1,0 @@
-time_s,direction,description,checked
-0.7,R->L,teal car,frame by frame on crossing cards
-3.4,R->L,black Mini,frame by frame on crossing cards
-6.0,R->L,silver SUV (Kia),frame by frame on crossing cards
-28.3,L->R,black hatchback,frame by frame on crossing cards
-30.3,R->L,grey SUV,frame by frame on crossing cards
