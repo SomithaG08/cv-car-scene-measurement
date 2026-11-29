@@ -1,8 +1,0 @@
-method,true,pred L->R,pred R->L,abs error,% error,crossings right,missed,false,abs error 37–55 s,seconds for the clip (CPU),cost USD,notes
-classical: MOG2 + contours + centroid tracker,7 / 8,7,2,6,40.0,5,10,4,6,23.2,0.0,
-pretrained YOLO11n + botsort (default),7 / 8,9,7,3,20.0,12,3,4,2,123.1,0.0,
-pretrained YOLO11n + botsort (tuned),7 / 8,7,6,2,13.3,13,2,0,1,123.0,0.0,
-fine-tuned YOLO11n + botsort (default),7 / 8,8,7,2,13.3,14,1,1,2,123.4,0.0,
-fine-tuned YOLO11n + botsort (tuned),7 / 8,8,7,2,13.3,14,1,1,2,123.6,0.0,
-"LLM gemini-4-hydrogen (56 frames, 1 every 1.0 s)",7 / 8,6,9,2,13.3,13,2,2,3,51.0,0.0905,"62040 tokens in, 9774 out"
-"LLM gemini-4-hydrogen (111 frames, 1 every 0.5 s)",7 / 8,6,10,3,20.0,13,2,3,3,98.1,0.1728,"122651 tokens in, 17964 out"

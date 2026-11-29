@@ -1,4 +1,0 @@
-method,true,pred L->R,pred R->L,abs error,% error,crossings right,missed,false,seconds for the clip (CPU),cost USD,notes
-classical: MOG2 + contours,1 / 4,1,4,0,0.0,4,1,1,27.9,0.0,
-pretrained YOLO11n + botsort (tuned),1 / 4,4,4,3,60.0,5,0,3,144.1,0.0,
-fine-tuned YOLO11n + botsort (tuned),1 / 4,4,4,3,60.0,5,0,3,138.6,0.0,

@@ -1,3 +1,0 @@
-error,time_s,direction,stage,det_recall_on_car,pred_ids_on_car,gt_cars_under_track
-missed,39.2,R->L,measure,0.89,1.0,
-false,42.6,L->R,detection (false positive),,,0.0
