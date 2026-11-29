@@ -1,0 +1,10 @@
+{
+  "pre_label_boxes": 506,
+  "final_boxes": 511,
+  "deleted": 20,
+  "added": 25,
+  "fixed": 0,
+  "frames_touched": 41,
+  "frames": 200,
+  "kept_unchanged_pct": 96.0
+}

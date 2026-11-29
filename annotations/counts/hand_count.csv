@@ -1,0 +1,16 @@
+time_s,direction,description,checked
+1.5,R->L,blue car (right road to left),frame by frame on crossing cards
+1.5,L->R,silver SUV (left to right exit),frame by frame on crossing cards
+4.5,R->L,grey minivan,frame by frame on crossing cards
+10.7,R->L,red car far lane,frame by frame on crossing cards
+13.4,R->L,white SUV far lane,frame by frame on crossing cards
+29.1,L->R,white van,frame by frame on crossing cards
+32.0,L->R,grey car behind the van,frame by frame on crossing cards
+33.4,L->R,dark grey hatchback,frame by frame on crossing cards
+36.3,L->R,second white van,frame by frame on crossing cards
+36.5,R->L,small dark car far lane,frame by frame on crossing cards
+39.2,R->L,dark car far lane,frame by frame on crossing cards
+39.8,L->R,black car,frame by frame on crossing cards
+45.1,R->L,white car far lane,frame by frame on crossing cards
+47.6,R->L,dark car far lane behind the tree,frame by frame on crossing cards
+51.8,L->R,dark SUV (MG),frame by frame on crossing cards

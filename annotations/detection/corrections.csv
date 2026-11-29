@@ -1,0 +1,46 @@
+action,image,box,x1,y1,x2,y2,note
+delete,main_00928.jpg,2.0,,,,,"Christmas tree, not a car"
+delete,main_01120.jpg,2.0,,,,,"Christmas tree, not a car"
+delete,main_01373.jpg,3.0,,,,,"front of the bus, buses are not counted"
+delete,main_01395.jpg,4.0,,,,,"front of the bus, buses are not counted"
+delete,main_01406.jpg,3.0,,,,,"Christmas tree, not a car"
+delete,main_01516.jpg,2.0,,,,,"front of the bus, buses are not counted"
+delete,main_01538.jpg,2.0,,,,,"Christmas tree, not a car"
+delete,main_01560.jpg,2.0,,,,,"Christmas tree, not a car"
+delete,main_01560.jpg,3.0,,,,,"front of the bus, buses are not counted"
+delete,main_01571.jpg,3.0,,,,,"Christmas tree, not a car"
+delete,main_01571.jpg,4.0,,,,,"front of the bus, buses are not counted"
+delete,main_01582.jpg,3.0,,,,,"Christmas tree, not a car"
+delete,main_01593.jpg,3.0,,,,,"Christmas tree, not a car"
+delete,main_01626.jpg,3.0,,,,,"front of the bus, buses are not counted"
+delete,main_01637.jpg,3.0,,,,,"front of the bus, buses are not counted"
+delete,main_01648.jpg,2.0,,,,,"front of the bus, buses are not counted"
+delete,main_01648.jpg,3.0,,,,,"Christmas tree, not a car"
+delete,main_00066.jpg,4.0,,,,,light inside the white SUV box
+delete,main_00822.jpg,3.0,,,,,duplicate box on the roof of car 1
+delete,main_00829.jpg,4.0,,,,,duplicate box on the roof of car 0
+add,main_00351.jpg,,334.1,598.4,393.0,631.2,red car missed (snapped to a low-confidence YOLO11x box)
+add,main_00358.jpg,,325.3,598.2,393.3,626.5,red car missed (snapped to a low-confidence YOLO11x box)
+add,main_00371.jpg,,219.3,588.5,257.6,619.4,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00385.jpg,,221.1,586.7,256.7,615.9,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00391.jpg,,219.1,582.9,256.3,614.7,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00398.jpg,,208.7,579.4,256.0,613.8,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00418.jpg,,205.8,579.3,253.3,611.6,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00424.jpg,,201.7,579.2,251.7,611.6,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00431.jpg,,204.8,578.4,250.7,610.9,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00438.jpg,,207.5,578.2,248.7,609.8,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00444.jpg,,208.3,577.8,251.0,609.6,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00458.jpg,,209.4,577.5,251.0,608.0,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00464.jpg,,315.9,580.5,353.4,602.9,red car near the pharmacy missed (snapped to a low-confidence YOLO11x box)
+add,main_00471.jpg,,216.8,576.1,255.4,606.3,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00471.jpg,,316.7,580.0,346.1,603.3,red car near the pharmacy missed (snapped to a low-confidence YOLO11x box)
+add,main_00537.jpg,,221.1,574.7,264.5,605.0,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00544.jpg,,222.9,572.7,265.5,605.3,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00550.jpg,,224.1,573.5,265.5,605.3,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00564.jpg,,223.4,574.0,268.3,605.2,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00570.jpg,,224.2,573.9,268.2,605.3,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00623.jpg,,228.6,570.3,275.0,605.1,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00630.jpg,,229.7,570.1,276.6,604.8,far van with headlights missed (snapped to a low-confidence YOLO11x box)
+add,main_00670.jpg,,195.0,572.3,242.3,601.5,dark car missed (snapped to a low-confidence YOLO11x box)
+add,main_01219.jpg,,491.1,600.0,526.7,626.9,car behind the bollards missed (snapped to a low-confidence YOLO11x box)
+add,main_01230.jpg,,488.4,594.6,524.6,629.7,car behind the bollards missed (snapped to a low-confidence YOLO11x box)
