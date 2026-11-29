@@ -1,0 +1,29 @@
+clip,t,dir,sources,label,n,decision
+hard,0.7,R->L,"ft,hand,pre",in hand count,1,"yes: crossing, in the count"
+hard,3.5,R->L,"ft,hand,pre",in hand count,2,"yes: crossing, in the count"
+hard,6.2,R->L,"ft,hand,pre",in hand count,3,"yes: crossing, in the count"
+hard,15.4,L->R,pre,only from: pre,4,"no: camera pans, car hovers at the line"
+hard,18.2,L->R,pre,only from: pre,5,"no: same car, camera pans"
+hard,20.9,L->R,"ft,pre","only from: ft,pre",6,no: motorbike
+hard,25.4,L->R,ft,only from: ft,7,no: cyclist
+hard,28.1,L->R,"ft,hand,pre",in hand count,8,"yes: crossing, in the count"
+hard,30.4,R->L,"ft,hand,pre",in hand count,9,"yes: crossing, in the count"
+main,1.1,R->L,"classical,ft,hand,pre",in hand count,1,"yes: crossing, in the count"
+main,1.4,L->R,"ft,hand,pre",in hand count,2,"yes: crossing, in the count"
+main,4.6,R->L,"ft,hand,pre",in hand count,3,"yes: crossing, in the count"
+main,10.7,R->L,"ft,hand,pre",in hand count,4,"yes: crossing, in the count"
+main,13.4,R->L,"ft,hand,pre",in hand count,5,"yes: crossing, in the count"
+main,29.1,L->R,"ft,hand,pre",in hand count,6,"yes: crossing, in the count"
+main,32.0,L->R,"ft,hand,pre",in hand count,7,"yes: crossing, in the count"
+main,32.7,R->L,classical,only from: classical,8,"no: classical blob error, no car crosses R->L"
+main,33.4,L->R,"ft,hand,pre",in hand count,9,"yes: crossing, in the count"
+main,36.3,L->R,"classical,ft,hand,pre",in hand count,10,"yes: crossing, in the count"
+main,36.6,R->L,"ft,hand",in hand count,11,"yes: crossing, in the count"
+main,39.2,R->L,"hand,pre",in hand count,12,"yes: crossing, in the count"
+main,39.7,L->R,"classical,ft,hand,pre",in hand count,13,"yes: crossing, in the count"
+main,42.6,L->R,ft,only from: ft,14,no: scooter
+main,45.0,L->R,classical,only from: classical,15,no: green Mini crosses and comes back (net 0)
+main,45.1,R->L,"ft,hand,pre",in hand count,16,"yes: crossing, in the count"
+main,47.6,R->L,"ft,hand",in hand count,17,"yes: crossing, in the count"
+main,51.5,L->R,"classical,ft,hand,pre",in hand count,18,"yes: crossing, in the count"
+main,55.0,L->R,classical,only from: classical,19,"no: end of clip, cars do not cross"
